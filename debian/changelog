@@ -1,0 +1,5 @@
+telegram-text (0.2.0-1) unstable; urgency=low
+
+  * Initial debian package release
+
+ -- Javier Palacios <javiplx@gmail.com>  Sat, 18 Oct 2025 11:14:01 +0200
